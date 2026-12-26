@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "FleetPulse",
+    "slug": "fleetpulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "FleetPulse uses your location to show live vehicle positions on the fleet map."
+      }
+    },
+    "android": {
+      "package": "com.fleetpulse.app",
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-location"
+    ],
+    "web": {}
+  }
+}
