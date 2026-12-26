@@ -15,12 +15,20 @@
       "package": "com.fleetpulse.app",
       "permissions": [
         "ACCESS_COARSE_LOCATION",
-        "ACCESS_FINE_LOCATION"
+        "ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
       ]
     },
     "plugins": [
       "expo-location"
     ],
-    "web": {}
+    "web": {},
+    "extra": {
+      "eas": {
+        "projectId": "10dbd82d-d933-4115-b8bd-4e8856d483c0"
+      }
+    },
+    "owner": "srinidhi-r"
   }
 }
